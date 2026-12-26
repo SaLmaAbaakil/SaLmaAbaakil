@@ -1,1 +1,16 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Salma Abaakil, Data and AI Engineering">
+  <rect width="1200" height="300" rx="18" fill="#211326"/>
+  <g stroke="#8D6277" stroke-width="2" fill="none" opacity="0.6">
+    <path d="M40 60 L120 110 L90 200 L180 240 M120 110 L200 70"/>
+    <path d="M1160 70 L1080 120 L1120 210 L1020 245 M1080 120 L1000 60"/>
+  </g>
+  <g fill="#EFC6D2">
+    <circle cx="40" cy="60" r="6"/><circle cx="120" cy="110" r="9"/><circle cx="90" cy="200" r="6"/><circle cx="180" cy="240" r="5"/><circle cx="200" cy="70" r="5"/>
+    <circle cx="1160" cy="70" r="6"/><circle cx="1080" cy="120" r="9"/><circle cx="1120" cy="210" r="6"/><circle cx="1020" cy="245" r="5"/><circle cx="1000" cy="60" r="5"/>
+  </g>
+  <g font-family="Georgia, serif" text-anchor="middle">
+    <text x="600" y="130" font-size="62" fill="#FCECF1">Salma Abaakil</text>
+    <text x="600" y="182" font-size="26" fill="#EFC6D2">Data &amp; AI Engineering</text>
+    <text x="600" y="235" font-size="17" fill="#C9AAB7" letter-spacing="3">PREPARE  •  EXPLORE  •  MODEL  •  COMMUNICATE</text>
+  </g>
+</svg>
