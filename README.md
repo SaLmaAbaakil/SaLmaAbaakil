@@ -83,8 +83,6 @@ What drives me is the journey from raw data to useful understanding:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SaLmaAbaakil&show_icons=true&hide_border=true&bg_color=211326&title_color=EFC6D2&text_color=F8EEF2&icon_color=BB8297" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaLmaAbaakil&layout=compact&hide_border=true&bg_color=211326&title_color=EFC6D2&text_color=F8EEF2" alt="Most used languages"/>
 <img src="https://streak-stats.demolab.com?user=SaLmaAbaakil&hide_border=true&background=211326&ring=EFC6D2&fire=BB8297&currStreakLabel=EFC6D2&sideLabels=F8EEF2&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C9AAB7" alt="GitHub contribution streak"/>
 
 </div>
