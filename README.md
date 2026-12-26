@@ -1,108 +1,104 @@
-<div align="center"><img src="assets/salma-banner.svg" width="100%" alt="Salma — Data and AI Engineering"/>
-<a href="https://salmaabaakil.github.io/Portfolio/">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-513047?style=for-the-badge&logo=googlechrome&logoColor=FCECF1&labelColor=211326" alt="Explore my portfolio"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/salma-abaakil-3235752a7/">
-  <img src="https://img.shields.io/badge/LET'S_CONNECT-BB8297?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=513047" alt="Connect on LinkedIn"/>
-</a>
+<div align="center">
 
+<img src="assets/salma-banner.svg" width="100%" alt="Salma Abaakil — Data and AI Engineering"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=19&duration=3200&pause=1000&color=C991A5&center=true&vCenter=true&width=720&lines=Curious+mind.+Analytical+thinking.;Exploring+the+world+of+Data+%26+AI.;Learning+today%2C+building+for+tomorrow." alt="Animated introduction"/></div><div align="center">✧ A thoughtful approach to data
-I’m Salma Abaakil, a Master's student in Data Engineering & Artificial Intelligence (IDIA) at ENSIASD Taroudant, Morocco.
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=21&duration=3200&pause=1000&color=C991A5&center=true&vCenter=true&width=720&lines=Data+%26+AI+Engineering+Student;Turning+raw+data+into+useful+insights.;Learning+today%2C+building+for+tomorrow." alt="Data and AI Engineering student, turning raw data into useful insights"/>
 
-I’m interested in the journey from raw data to useful understanding: preparing information, exploring patterns, building predictive models, and communicating insights clearly. My background combines Big Data studies with a foundation in Web Full-Stack Development.
-</div><table>
+<a href="https://salmaabaakil.github.io/Portfolio/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-513047?style=for-the-badge&logo=googlechrome&logoColor=FCECF1" alt="Explore my portfolio"/></a>
+<a href="https://www.linkedin.com/in/salma-abaakil-3235752a7/"><img src="https://img.shields.io/badge/LET'S_CONNECT-BB8297?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="Connect on LinkedIn"/></a>
+
+</div>
+
+## ✧ Hello, I'm Salma
+
+I'm a Master's student in **Data Engineering & Artificial Intelligence (IDIA)** at ENSIASD Taroudant, Morocco. I combine a **Big Data** background with a foundation in **Full-Stack Web Development**.
+
+What drives me is the journey from raw data to useful understanding:
+
+<div align="center">
+
+**Prepare** → **Explore** → **Model** → **Communicate**
+
+</div>
+
+## ✧ Selected Work
+
+<table>
 <tr>
 <td width="50%" valign="top">
-EDUCATION
-
-Master's — Data Engineering & Artificial Intelligence (IDIA)
-ENSIASD Taroudant · In progress
-
-Bachelor's — Infrastructures, Traitement et Analyse des Données Massives
-EST Fquih Ben Salah · Université Sultan Moulay Slimane
-
-DTS — Développement Digital, Web Full Stack
-ISTA Aït Melloul
+<h3>🛒 Market Basket Analysis</h3>
+<p><b>Which products are bought together?</b><br/>Comparing Apriori and FP-Growth on large-scale Instacart transaction data.</p>
+<p><code>Python</code> <code>Pandas</code> <code>Apriori</code> <code>FP-Growth</code></p>
+<p><a href="https://github.com/SaLmaAbaakil/instacart-association-rules-final"><b>View project ↗</b></a></p>
 </td>
 <td width="50%" valign="top">
-AREAS I’M EXPLORING
-
-✦ Data Analytics & Data Mining
-✦ Business Intelligence
-✦ Machine Learning
-✦ Natural Language Processing
-✦ Big Data & Data Engineering
-</td>
-</tr>
-</table><div align="center">✧ Selected work
-Projects where I turn concepts into practical experiments.
-</div><table>
-<tr>
-<td width="50%" valign="top">01 · Market Basket Analysis
-Instacart — Association Rules Mining
-
-Exploring product relationships and comparing Apriori with FP-Growth on large-scale transaction data.
-
-Python Pandas Apriori FP-Growth
-
-<a href="https://github.com/SaLmaAbaakil/instacart-association-rules-final">VIEW PROJECT ↗</a>
-</td>
-<td width="50%" valign="top">02 · Medical Image ML
-Brain Tumor Classification
-
-An MRI classification workflow using feature extraction, feature selection, and classical machine learning.
-
-Python HOG DWT Scikit-learn
-
-<a href="https://github.com/SaLmaAbaakil/Brain-Tumor-Classification-ML">VIEW PROJECT ↗</a>
+<h3>🧠 Brain Tumor Classification</h3>
+<p><b>What can classical ML learn from MRI scans?</b><br/>A workflow with feature extraction, feature selection and classification.</p>
+<p><code>Python</code> <code>HOG</code> <code>DWT</code> <code>Scikit-learn</code></p>
+<p><a href="https://github.com/SaLmaAbaakil/Brain-Tumor-Classification-ML"><b>View project ↗</b></a></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">03 · Natural Language Processing
-CEFR Text Classification
-
-Exploring text preprocessing and classification of English reading passages by proficiency level.
-
-Python NLTK NLP Naive Bayes
-
-<a href="https://github.com/SaLmaAbaakil/LinguisticLevel">VIEW PROJECT ↗</a>
+<td width="50%" valign="top">
+<h3>📚 CEFR Text Classification</h3>
+<p><b>How difficult is an English text?</b><br/>Classifying reading passages by proficiency level with NLP.</p>
+<p><code>Python</code> <code>NLTK</code> <code>NLP</code> <code>Naive Bayes</code></p>
+<p><a href="https://github.com/SaLmaAbaakil/LinguisticLevel"><b>View project ↗</b></a></p>
 </td>
-<td width="50%" valign="top">04 · Business Intelligence
-Sales & Delivery Dashboard
-
-An interactive dashboard for business reporting and sales/delivery performance analysis.
-
-Power BI Power Query DAX
-
-<a href="https://github.com/SaLmaAbaakil/Powerbi-Sales-Delivery-Dashboard">VIEW PROJECT ↗</a>
+<td width="50%" valign="top">
+<h3>📊 Sales & Delivery Dashboard</h3>
+<p><b>How are sales and deliveries performing?</b><br/>An interactive dashboard for business reporting.</p>
+<p><code>Power BI</code> <code>Power Query</code> <code>DAX</code></p>
+<p><a href="https://github.com/SaLmaAbaakil/Powerbi-Sales-Delivery-Dashboard"><b>View project ↗</b></a></p>
 </td>
 </tr>
-</table><div align="center">
-<a href="https://salmaabaakil.github.io/Portfolio/"><b>Discover my projects, certificates and journey in my interactive portfolio →</b></a>
-</div><div align="center">✧ My toolkit
+</table>
+
+## ✧ Toolkit
+
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode&theme=light" alt="Python, MySQL, Git, GitHub and VS Code"/>
 
+</div>
 
-<img src="https://img.shields.io/badge/DATA_ANALYSIS-Pandas_%7C_NumPy_%7C_Jupyter-513047?style=flat-square" alt="Data analysis"/>
-<img src="https://img.shields.io/badge/BI-Power_BI_%7C_Power_Query_%7C_DAX-BB8297?style=flat-square" alt="Business intelligence"/>
-<img src="https://img.shields.io/badge/AI_%26_ML-Scikit--learn_%7C_NLP-8D6277?style=flat-square" alt="AI and machine learning"/>
-<img src="https://img.shields.io/badge/ENGINEERING-Big_Data_%7C_Spark-513047?style=flat-square" alt="Data engineering"/></div><div align="center">✧ A glimpse at my GitHub
+| Area | Tools |
+|---|---|
+| **Data Analysis** | Pandas · NumPy · Jupyter |
+| **Business Intelligence** | Power BI · Power Query · DAX |
+| **Machine Learning & NLP** | Scikit-learn · NLTK |
+| **Data Engineering** | Big Data · Spark |
+
+**Currently exploring:** Data Mining · Machine Learning · Natural Language Processing · Data Engineering
+
+## ✧ Education
+
+| Degree | School |
+|---|---|
+| **Master's**, Data Engineering & AI (IDIA), *in progress* | ENSIASD Taroudant |
+| **Bachelor's**, Infrastructures, Traitement et Analyse des Données Massives | EST Fquih Ben Salah, Université Sultan Moulay Slimane |
+| **DTS**, Développement Digital, Web Full Stack | ISTA Aït Melloul |
+
+## ✧ GitHub Activity
+
+<div align="center">
+
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=SaLmaAbaakil&show_icons=true&hide_border=true&bg_color=211326&title_color=EFC6D2&text_color=F8EEF2&icon_color=BB8297" alt="GitHub statistics"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaLmaAbaakil&layout=compact&hide_border=true&bg_color=211326&title_color=EFC6D2&text_color=F8EEF2" alt="Most used languages"/>
-<img src="https://streak-stats.demolab.com?user=SaLmaAbaakil&hide_border=true&background=211326&ring=EFC6D2&fire=BB8297&currStreakLabel=EFC6D2&sideLabels=F8EEF2&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C9AAB7" alt="GitHub contribution streak"/></div><div align="center">♡ Let’s connect
-Always happy to connect with people who are curious about data, AI, and thoughtful technology.
-<a href="https://www.linkedin.com/in/salma-abaakil-3235752a7/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Salma_Abaakil-513047?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://salmaabaakil.github.io/Portfolio/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Visit_my_website-BB8297?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://github.com/SaLmaAbaakil">
-  <img src="https://img.shields.io/badge/GITHUB-Follow_my_work-211326?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+<img src="https://streak-stats.demolab.com?user=SaLmaAbaakil&hide_border=true&background=211326&ring=EFC6D2&fire=BB8297&currStreakLabel=EFC6D2&sideLabels=F8EEF2&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C9AAB7" alt="GitHub contribution streak"/>
 
+</div>
+
+---
+
+<div align="center">
+
+### ♡ Let's Connect
+
+Always happy to meet people who are curious about data, AI and thoughtful technology.
+
+**[Portfolio](https://salmaabaakil.github.io/Portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/salma-abaakil-3235752a7/)** · **[GitHub](https://github.com/SaLmaAbaakil)**
 
 <sub>✧ Built with curiosity, care, and a love for learning. ✧</sub>
+
 </div>
