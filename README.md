@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/salma-banner.svg" width="100%" alt="Salma Abaakil — Data and AI Engineering"/>
+<img src="https://raw.githubusercontent.com/SaLmaAbaakil/SaLmaAbaakil/master/assets/salma-banner.svg" width="100%" alt="Salma Abaakil — Data and AI Engineering"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=21&duration=3200&pause=1000&color=C991A5&center=true&vCenter=true&width=720&lines=Data+%26+AI+Engineering+Student;Turning+raw+data+into+useful+insights.;Learning+today%2C+building+for+tomorrow." alt="Data and AI Engineering student, turning raw data into useful insights"/>
 
